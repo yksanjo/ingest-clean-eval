@@ -54,6 +54,10 @@ The fact got separated from its subject: "Pairing uses Bluetooth Low Energy" | "
 3. **`retrieve.py`** is a 30-line keyword retriever, standing in for whatever you actually use (BM25, embeddings). It writes tally cases with the retrieved context in `vars.context`.
 4. **`tally run`** scores each case. The config uses the `echo` provider, which returns the prompt itself, so the eval asks a narrower question: *did the answer survive extraction, cleaning and retrieval?* That runs offline with no API key. To test real answers, change `[provider]` in `eval.toml` to `anthropic` or `openai`. Completions are cached, so after the first run, changes to scorers or expected answers re-score for free.
 
+## More examples
+
+- [`examples/advisories`](examples/advisories): real security advisories from RustSec and GitHub (Markdown plus full HTML pages). seam removes a quarter of the chunks as boilerplate and mirrors, and no answer is lost.
+
 ## Run it
 
 Needs `ripdoc`, `seam` and `tally` on your PATH (see the install column above, or download binaries from each repo's releases) and Python 3 for `retrieve.py`.

@@ -1,0 +1,13 @@
+{"id": "crossbeam-patched", "question": "Which crossbeam-channel version patches the double free on Drop?", "answer": "0.5.15"}
+{"id": "crossbeam-affected", "question": "Which crossbeam-channel affected versions have the double free on Drop?", "answer": ">= 0.5.12, < 0.5.15"}
+{"id": "crossbeam-cve", "question": "What is the CVE ID of the crossbeam-channel double free?", "answer": "CVE-2025-4574"}
+{"id": "deno-patched", "question": "Which deno version patches the node:sqlite permission bypass?", "answer": "2.2.5"}
+{"id": "deno-affected", "question": "Which deno affected versions have the node:sqlite permission bypass?", "answer": ">= 2.2.0, < 2.2.5"}
+{"id": "capnp-severity", "question": "What severity is the capnp Cap'n Proto undefined behavior in constant::Reader?", "answer": "Critical"}
+{"id": "capnp-patched", "question": "Which capnp version patches the Cap'n Proto undefined behavior?", "answer": "0.24.0"}
+{"id": "below-cve", "question": "What is the CVE ID of the below incorrect permission assignment?", "answer": "CVE-2025-27591"}
+{"id": "below-patched", "question": "Which below version patches the incorrect permission assignment?", "answer": "0.9.0"}
+{"id": "tar-patched", "question": "Which astral-tokio-tar version patches the PAX header desynchronization?", "answer": "0.5.6"}
+{"id": "ammonia-patched", "question": "Which ammonia 4.1 version patches the SVG and MathML mutation XSS?", "answer": "4.1.2"}
+{"id": "alloy-patched", "question": "Which alloy-dyn-abi 1.x version patches the TypedData hashing DoS?", "answer": "1.4.1"}
+{"id": "adler-alternative", "question": "The adler crate is unmaintained. What should I switch to?", "answer": "adler2"}

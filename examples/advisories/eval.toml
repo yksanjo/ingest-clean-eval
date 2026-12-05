@@ -1,0 +1,19 @@
+# Offline: the echo provider returns the prompt, so `contains` checks that
+# the retrieved context holds the answer. Swap [provider] for a real model
+# to test answers end to end.
+name = "advisories"
+dataset = "out/cases.jsonl"
+
+[provider]
+kind = "echo"
+
+[run]
+system = "Answer from the advisories in the context only. Quote version ranges exactly."
+template = """Context:
+{{vars.context}}
+
+Question: {{input}}"""
+
+[[scorers]]
+name = "answer_in_context"
+kind = "contains"
