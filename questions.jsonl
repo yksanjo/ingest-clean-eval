@@ -1,0 +1,12 @@
+{"id": "charge-time", "question": "How long should I charge the K2 before first use?", "answer": "3 hours"}
+{"id": "battery-life", "question": "How long does a full charge last without sun?", "answer": "21 days"}
+{"id": "pairing-range", "question": "What is the Bluetooth pairing range?", "answer": "30 meters"}
+{"id": "upload-interval", "question": "How often does the K2 upload readings to the gateway?", "answer": "every 15 minutes"}
+{"id": "stake-depth", "question": "How deep should the stake go into the soil?", "answer": "15 cm"}
+{"id": "error-e3", "question": "What does error E3 with amber flashes mean?", "answer": "no gateway in range"}
+{"id": "factory-reset", "question": "How do I factory reset the sensor?", "answer": "20 seconds"}
+{"id": "recalibrate", "question": "How do I fix moisture calibration drift after fertilizer?", "answer": "Dry Soil Reference"}
+{"id": "warranty-length", "question": "How long is the warranty coverage period?", "answer": "24 months"}
+{"id": "battery-warranty", "question": "How many charge cycles does the battery warranty cover?", "answer": "500 charge cycles"}
+{"id": "serial-location", "question": "Where is the serial number printed for a warranty claim?", "answer": "under the solar panel"}
+{"id": "support-response", "question": "How quickly does the support team answer emails?", "answer": "one business day"}

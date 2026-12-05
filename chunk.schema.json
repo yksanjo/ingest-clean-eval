@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "required": ["doc_id", "source", "text", "heading_path", "n_tokens"],
+  "properties": {
+    "text": {"type": "string", "minLength": 20},
+    "heading_path": {"type": "array", "items": {"type": "string"}},
+    "n_tokens": {"type": "integer", "minimum": 1}
+  }
+}

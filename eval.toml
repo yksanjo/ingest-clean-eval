@@ -1,0 +1,22 @@
+# Offline by default: the echo provider returns the rendered prompt, so
+# `contains` checks whether the retrieved context still holds the answer.
+# That tests extraction, cleaning and retrieval with no API key.
+# Swap [provider] for a real model to test answers end to end, e.g.
+#   kind = "anthropic"
+#   model = "claude-haiku-4-5"
+name = "kestrel-rag"
+dataset = "out/cases.jsonl"
+
+[provider]
+kind = "echo"
+
+[run]
+system = "Answer using only the context. If the answer is not there, say you don't know."
+template = """Context:
+{{vars.context}}
+
+Question: {{input}}"""
+
+[[scorers]]
+name = "answer_in_context"
+kind = "contains"

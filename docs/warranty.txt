@@ -1,0 +1,9 @@
+Kestrel K2 Limited Warranty
+
+Coverage. Kestrel Labs warrants the K2 against defects in materials and workmanship for 24 months from the date of purchase.
+
+Exclusions. The warranty does not cover damage from lightning strikes, submersion deeper than 1 meter, or use with third-party solar panels.
+
+Battery. The battery is covered for 12 months or 500 charge cycles, whichever comes first.
+
+Claims. To file a claim, send the serial number printed under the solar panel and a photo of the fault to warranty@kestrel.example.
