@@ -10,8 +10,16 @@ import sys
 STOP = set("a an and are as at be before by can do does for from how i in is it of on or should the to what where with my k2 kestrel".split())
 
 
+def stem(word):
+    """Crude suffix stripping so "patches", "patched" and "patch" match."""
+    for suffix in ("ing", "es", "ed", "s"):
+        if len(word) > len(suffix) + 3 and word.endswith(suffix):
+            return word[: -len(suffix)]
+    return word
+
+
 def words(text):
-    return {w for w in re.findall(r"[a-z0-9]+", text.lower()) if w not in STOP}
+    return {stem(w) for w in re.findall(r"[a-z0-9]+", text.lower()) if w not in STOP}
 
 
 def main(chunks_path, questions_path, out_path, k=2):

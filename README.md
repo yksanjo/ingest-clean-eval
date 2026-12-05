@@ -51,7 +51,7 @@ The fact got separated from its subject: "Pairing uses Bluetooth Low Energy" | "
 
 1. **`ripdoc ingest`** walks `docs/` and writes one JSON chunk per line with `source`, `heading_path`, `text` and `n_tokens`. HTML navigation and footers are dropped.
 2. **`seam validate`** checks every chunk against `chunk.schema.json`. **`seam dedup`** removes exact repeats, then near-duplicates by MinHash. **`seam tokens --max`** caps chunk size.
-3. **`retrieve.py`** is a 30-line keyword retriever, standing in for whatever you actually use (BM25, embeddings). It writes tally cases with the retrieved context in `vars.context`.
+3. **`retrieve.py`** is a small keyword retriever, standing in for whatever you actually use (BM25, embeddings). It writes tally cases with the retrieved context in `vars.context`.
 4. **`tally run`** scores each case. The config uses the `echo` provider, which returns the prompt itself, so the eval asks a narrower question: *did the answer survive extraction, cleaning and retrieval?* That runs offline with no API key. To test real answers, change `[provider]` in `eval.toml` to `anthropic` or `openai`. Completions are cached, so after the first run, changes to scorers or expected answers re-score for free.
 
 ## More examples
