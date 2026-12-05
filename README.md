@@ -36,16 +36,16 @@ kestrel-rag · echo
 Shrinking the chunks breaks retrieval, and the diff shows which cases broke and why:
 
 ```text
-pass rate 100.0% → 75.0% (-25.0 pts)
-3 regressions · 0 fixes · 0 still failing · 9 unchanged passing · 12 outputs changed
+pass rate 100.0% → 66.7% (-33.3 pts)
+4 regressions · 0 fixes · 0 still failing · 8 unchanged passing · 12 outputs changed
 
 REGRESSED pairing-range
   before: Context: Kestrel K2 Setup Guide > Pairing Hold the button for 5 seconds until the ring light pulses …
-  after:  Context: Kestrel K2 Setup Guide > Pairing Pairing uses Bluetooth Low Energy and works from up to 30 …
+  after:  Context: Kestrel K2 Setup Guide > Pairing Pairing uses Bluetooth Low Energy --- Kestrel K2 Setup Gui…
   ✗ answer_in_context: missing "30 meters"
 ```
 
-The answer was split across two chunks ("up to 30" | "meters away"). In the same run seam also flags a 7-character junk chunk (`"Claims."`) that the schema rejects.
+The fact got separated from its subject: "Pairing uses Bluetooth Low Energy" | "and works from up to 30 meters away." The second chunk shares no words with the question, so retrieval never finds it.
 
 ### What each step does
 
