@@ -56,7 +56,7 @@ The fact got separated from its subject: "Pairing uses Bluetooth Low Energy" | "
 
 ## More examples
 
-- [`examples/advisories`](examples/advisories): real security advisories from RustSec and GitHub (Markdown plus full HTML pages). seam removes a quarter of the chunks as boilerplate and mirrors, and no answer is lost.
+- [`examples/advisories`](examples/advisories): real security advisories from RustSec and GitHub (Markdown plus full HTML pages). seam removes 23% of the chunks as boilerplate and mirrors, and no answer is lost.
 
 ## Run it
 
